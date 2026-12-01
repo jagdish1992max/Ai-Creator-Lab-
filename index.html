@@ -1,45 +1,155 @@
 <!DOCTYPE html>
-<html lang="hi">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Creator Growth Hub | Free AI Tools & Tips</title>
-    <style>
-        body { font-family: Arial, sans-serif; margin: 0; padding: 20px; background: #f4f4f9; color: #333; }
-        .container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
-        h1 { color: #e91e63; text-align: center; }
-        .btn { display: block; background: #e91e63; color: white; text-decoration: none; padding: 12px; text-align: center; border-radius: 6px; margin: 10px 0; }
-        .btn:hover { background: #c2185b; }
-        ul { padding-left: 20px; }
-        .free-tag { background: #4caf50; color: white; padding: 2px 6px; border-radius: 4px; font-size: 12px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Creator Lab — Free AI Tools & Growth Tips</title>
+<meta name="description" content="Free AI tools, Claude Code tutorials and growth tips for new Instagram & YouTube creators. Zero budget, real results.">
+<style>
+:root{
+  --bg:#0a0a12; --card:#14141f; --line:#25253a;
+  --txt:#e8e8f0; --dim:#9a9ab0;
+  --neon1:#a855f7; --neon2:#3b82f6; --neon3:#22d3ee;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+a{color:inherit;text-decoration:none}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:50;background:rgba(10,10,18,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;max-width:760px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;letter-spacing:-.3px}
+.logo{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--neon1),var(--neon2) 55%,var(--neon3));display:grid;place-items:center;font-size:15px;font-weight:800;color:#fff}
+.nav-links{display:flex;gap:16px;font-size:14px;color:var(--dim)}
+.nav-links a:hover{color:var(--neon3)}
+
+/* HERO */
+header{padding:56px 0 44px;text-align:center;position:relative}
+header:before{content:"";position:absolute;inset:0;background:radial-gradient(560px 220px at 50% 0%,rgba(168,85,247,.20),transparent 70%);pointer-events:none}
+h1{font-size:clamp(28px,7vw,42px);line-height:1.18;letter-spacing:-1px;margin-bottom:14px}
+.grad{background:linear-gradient(100deg,var(--neon1),var(--neon3));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sub{color:var(--dim);font-size:16px;max-width:520px;margin:0 auto 26px}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:11px;font-size:14.5px;font-weight:600;border:1px solid transparent;display:inline-block}
+.btn-p{background:linear-gradient(120deg,var(--neon1),var(--neon2));color:#fff;box-shadow:0 6px 22px rgba(168,85,247,.32)}
+.btn-g{border-color:var(--line);background:var(--card);color:var(--txt)}
+
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:36px 0 8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:16px 8px;text-align:center}
+.stat b{display:block;font-size:20px;background:linear-gradient(120deg,var(--neon3),var(--neon1));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.stat span{font-size:11.5px;color:var(--dim)}
+
+/* SECTIONS */
+section{padding:44px 0}
+h2{font-size:22px;letter-spacing:-.4px;margin-bottom:6px}
+.h2sub{color:var(--dim);font-size:14px;margin-bottom:22px}
+
+/* TOOL CARDS */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:17px;transition:.2s}
+.card:hover{border-color:var(--neon1);transform:translateY(-2px)}
+.card h3{font-size:15.5px;margin-bottom:6px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.card p{font-size:13px;color:var(--dim)}
+.tag{font-size:9.5px;padding:2px 7px;border-radius:20px;font-weight:700;letter-spacing:.4px}
+.free{background:rgba(34,211,238,.14);color:var(--neon3);border:1px solid rgba(34,211,238,.35)}
+
+/* TIPS */
+.tip{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.tip:last-child{border-bottom:0}
+.num{flex:0 0 26px;height:26px;border-radius:8px;background:rgba(168,85,247,.15);color:var(--neon1);display:grid;place-items:center;font-size:12.5px;font-weight:700}
+.tip b{font-size:14.5px;display:block}
+.tip p{font-size:13px;color:var(--dim)}
+
+/* CTA BOX */
+.box{background:linear-gradient(140deg,rgba(168,85,247,.14),rgba(59,130,246,.08));border:1px solid rgba(168,85,247,.3);border-radius:18px;padding:30px 22px;text-align:center}
+
+/* FOOTER */
+footer{border-top:1px solid var(--line);padding:28px 0 40px;text-align:center;color:var(--dim);font-size:12.5px}
+.socials{display:flex;gap:10px;justify-content:center;margin-bottom:14px;flex-wrap:wrap}
+.soc{font-size:13px;padding:8px 15px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+.soc:hover{border-color:var(--neon3);color:var(--neon3)}
+</style>
 </head>
 <body>
-    <div class="container">
-        <h1>🚀 Creator Growth Hub</h1>
-        <p>Naye Instagram/YouTube creators ke liye <strong>free</strong> growth tips, AI tools aur resources.</p>
-        
-        <h2>📈 Free Growth Tips</h2>
-        <ul>
-            <li>Daily consistency > perfection</li>
-            <li>Hook pehle 3 seconds mein laga do</li>
-            <li>Hashtags: 3-5 relevant, zyada nahi</li>
-            <li>Community se baat karo (reply comments)</li>
-        </ul>
 
-        <h2>🛠️ Free AI Tools <span class="free-tag">ZERO COST</span></h2>
-        <ul>
-            <li><strong>Claude Code</strong> - Coding aur content likhne ke liye</li>
-            <li><strong>Canva Free</strong> - Thumbnails aur posts banane ke liye</li>
-            <li><strong>CapCut</strong> - Video editing mobile par free</li>
-            <li><strong>Google Trends</strong> - Trending topics dhoondne ke liye</li>
-        </ul>
-
-        <a href="#" class="btn">📱 Subscribe for Free Tips</a>
-        
-        <p style="font-size: 12px; color: #666; text-align: center; margin-top: 30px;">
-            Built with ❤️ using GitHub Pages. 100% Free.
-        </p>
+<nav>
+  <div class="nav-in">
+    <div class="brand"><span class="logo">A</span> AI Creator Lab</div>
+    <div class="nav-links">
+      <a href="#tools">Tools</a>
+      <a href="#tips">Tips</a>
+      <a href="#follow">Follow</a>
     </div>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <h1>Learn AI.<br><span class="grad">Build Smarter.</span></h1>
+    <p class="sub">Naye Instagram &amp; YouTube creators ke liye free AI tools, Claude Code tutorials aur growth tips — <strong>zero budget</strong> mein.</p>
+    <div class="cta">
+      <a class="btn btn-p" href="https://youtube.com/@AiCreatorLab" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+      <a class="btn btn-g" href="#tools">Free Tools →</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>64+</b><span>YouTube Subs</span></div>
+      <div class="stat"><b>109+</b><span>Instagram</span></div>
+      <div class="stat"><b>100%</b><span>Free Tools</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="tools">
+  <div class="wrap">
+    <h2>🛠️ Free AI Tools</h2>
+    <p class="h2sub">Yeh sab tools free hain — try kiya hua aur creator-friendly.</p>
+    <div class="grid">
+      <div class="card"><h3>Claude Code <span class="tag free">FREE TIER</span></h3><p>Coding, automation aur content likhne ke liye best AI. Terminal mein chalta hai.</p></div>
+      <div class="card"><h3>CapCut <span class="tag free">FREE</span></h3><p>Mobile par Reels aur Shorts edit karo — templates ready-made hain.</p></div>
+      <div class="card"><h3>Canva <span class="tag free">FREE</span></h3><p>Thumbnails, Instagram posts aur carousels seconds mein banao.</p></div>
+      <div class="card"><h3>GitHub Pages <span class="tag free">100% FREE</span></h3><p>Apni website free host karo — custom domain bhi lagao. Yehi site isi par hai!</p></div>
+      <div class="card"><h3>ElevenLabs Alternative <span class="tag free">OPEN SOURCE</span></h3><p>Locally chalta hai, voice cloning free — paid subscription ki zaroorat nahi.</p></div>
+      <div class="card"><h3>Google Trends <span class="tag free">FREE</span></h3><p>Trending topics dhoondho aur video ka viral chance badhao.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="tips">
+  <div class="wrap">
+    <h2>📈 Growth Tips</h2>
+    <p class="h2sub">Jo tips practically kaam karti hain.</p>
+    <div class="tip"><div class="num">1</div><div><b>Hook pehle 3 second mein</b><p>Shuruat mein hi value do — warna log scroll kar dete hain.</p></div></div>
+    <div class="tip"><div class="num">2</div><div><b>Consistency &gt; Perfection</b><p>Har hafte 2 achhi videos &gt; mahine mein 1 perfect video.</p></div></div>
+    <div class="tip"><div class="num">3</div><div><b>3-5 relevant hashtags</b><p>Zaada hashtag spam lagta hai, kam mein reach nahi milti.</p></div></div>
+    <div class="tip"><div class="num">4</div><div><b>Comments ka reply karo</b><p>Har reply se algorithm ko engagement signal milta hai.</p></div></div>
+    <div class="tip"><div class="num">5</div><div><b>Ek video, 3 platforms</b><p>YouTube → Shorts → Reel. Ek content, teen jagah reach.</p></div></div>
+  </div>
+</section>
+
+<section id="follow">
+  <div class="wrap">
+    <div class="box">
+      <h2>Free AI ka safar — saath chalo 🚀</h2>
+      <p class="h2sub" style="margin-bottom:20px">Naye tutorials, free tools aur growth hacks ke liye follow karo.</p>
+      <div class="cta">
+        <a class="btn btn-p" href="https://youtube.com/@AiCreatorLab" target="_blank" rel="noopener">▶ Subscribe YouTube</a>
+        <a class="btn btn-g" href="https://instagram.com/aicreatorlab.in_" target="_blank" rel="noopener">📸 Follow Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="socials">
+      <a class="soc" href="https://youtube.com/@AiCreatorLab" target="_blank" rel="noopener">YouTube</a>
+      <a class="soc" href="https://instagram.com/aicreatorlab.in_" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <p>AI Creator Lab · Built with ❤️ on GitHub Pages · 100% Free</p>
+  </div>
+</footer>
+
 </body>
 </html>
